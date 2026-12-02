@@ -11,26 +11,15 @@ this repository. This file is short and it is binding.
 A check enforces it (`.github/workflows/scpe.yml`, SCPE level 1). Without a disclosure
 the check FAILS — this is a gate, not a report.
 
-Two accepted forms. Either is enough:
-
-**A commit trailer** — preferred for agents, because it travels with the commit:
-
-```
-build: pin actions/checkout to a commit sha
-
-Pin the action to a commit so the workflow cannot change under us.
-
-Assisted-by: google-labs-jules
-```
-
-**A checked box in the PR body**, from `.github/pull_request_template.md`:
+AI use is disclosed only through the checkbox in the pull request template
+(`.github/pull_request_template.md`), never with a commit trailer:
 
 ```
 - [x] I used generative AI for part of this change
 ```
 
-`Assisted-by: none` (or `no`) is equally valid when no AI was involved. Declaring the
-absence is a disclosure; saying nothing is not.
+Tick the other box when no AI was involved. Declaring the absence is a disclosure;
+saying nothing is not.
 
 ## What does NOT count, and why
 
